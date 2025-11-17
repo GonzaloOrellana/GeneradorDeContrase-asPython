@@ -1,0 +1,2 @@
+<built-in method capitalize of str object at 0x0000018B2C586BF0>: g_5j@G*!
+<built-in method capitalize of str object at 0x00000204E6916BF0>: 389yB<]u
